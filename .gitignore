@@ -1,0 +1,13 @@
+# Ignore uploaded resume files
+static/uploads/*
+
+# Keep uploads folder
+!static/uploads/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+project/
