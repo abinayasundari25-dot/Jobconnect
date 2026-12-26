@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h2>Candidate Dashboard</h2>
+    <p>Welcome to your JobConnect Dashboard!</p>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h3>My Profile</h3>
+            <p>View and update your profile details.</p>
+            <a href="/candidate-profile">View Profile</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Available Jobs</h3>
+            <p>Explore available job opportunities.</p>
+            <a href="/jobs">Find Jobs</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Applied Jobs</h3>
+            <p>Track your job applications.</p>
+            <a href="#">View Applications</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Upload Resume</h3>
+            <p>Upload and manage your resume.</p>
+            <a href="/resume-upload">Upload Resume</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

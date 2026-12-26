@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="login-container">
+    <div class="login-box">
+
+        <h2>Upload Resume</h2>
+        {% if message %}
+        <p style="color: green; text-align: center;">
+            {{ message }}
+        </p>
+        {% endif %}
+        <p>Upload your resume to apply for job opportunities.</p>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            <div class="form-group">
+                <label>Candidate Name</label>
+                <input type="text" name="candidate_name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Select Resume (PDF or DOC/DOCX)</label>
+                <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+            </div>
+
+            <button type="submit">Upload Resume</button>
+
+        </form>
+
+    </div>
+</div>
+
+{% endblock %}
