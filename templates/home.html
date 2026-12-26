@@ -1,0 +1,107 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero-section text-center py-5">
+    <div class="container">
+
+        <h1 class="display-4 fw-bold">
+            Find Your Dream Job
+        </h1>
+
+        <p class="lead">
+            Discover thousands of job opportunities
+            and build your career with JobConnect.
+        </p>
+
+        <!-- Job Search Form -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-8">
+
+                <form class="row g-2">
+
+                    <div class="col-md-5">
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Job title or keyword">
+                    </div>
+
+                    <div class="col-md-4">
+                        <input type="text"
+                               class="form-control"
+                               placeholder="Location">
+                    </div>
+
+                    <div class="col-md-3">
+                        <button type="button"
+                                class="btn btn-primary w-100">
+                            Search Jobs
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Featured Jobs Section -->
+<section class="container my-5">
+
+    <h2 class="text-center mb-4">
+        Featured Jobs
+    </h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5>Python Developer</h5>
+                    <p>ABC Technologies</p>
+                    <p>Location: Chennai</p>
+                    <p>Job Type: Full Time</p>
+                    <button class="btn btn-outline-primary">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5>Web Developer</h5>
+                    <p>XYZ Solutions</p>
+                    <p>Location: Bangalore</p>
+                    <p>Job Type: Full Time</p>
+                    <button class="btn btn-outline-primary">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5>Frontend Developer</h5>
+                    <p>Tech World</p>
+                    <p>Location: Madurai</p>
+                    <p>Job Type: Internship</p>
+                    <button class="btn btn-outline-primary">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
