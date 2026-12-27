@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h2>Employer Dashboard</h2>
+    <p>Welcome to your JobConnect Employer Dashboard!</p>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h3>Create Job Vacancy</h3>
+            <p>Post new job opportunities for candidates.</p>
+            <a href="/create-job">Create Job</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Manage Job Vacancies</h3>
+            <p>View, edit and manage your posted jobs.</p>
+            <a href="/manage-jobs">Manage Jobs</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>View Applicants</h3>
+            <p>View candidate details and applications.</p>
+            <a href="/applicants">View Applicants</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Company Profile</h3>
+            <p>View and update your company information.</p>
+            <a href="/employer-register">Company Profile</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

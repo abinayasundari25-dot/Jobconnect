@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="login-container">
+    <div class="login-box">
+
+        <h2>Create Job Vacancy</h2>
+        <p>Post a new job opportunity on JobConnect</p>
+
+        <form onsubmit="alert('Job vacancy created successfully!'); return false;">
+
+            <div class="form-group">
+                <label>Job Title</label>
+                <input type="text" name="job_title" placeholder="Enter job title" required>
+            </div>
+
+            <div class="form-group">
+                <label>Company Name</label>
+                <input type="text" name="company_name" placeholder="Enter company name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Job Description</label>
+                <textarea name="job_description" placeholder="Enter job description" rows="4" required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Required Skills</label>
+                <input type="text" name="skills" placeholder="Enter required skills" required>
+            </div>
+
+            <div class="form-group">
+                <label>Job Location</label>
+                <input type="text" name="location" placeholder="Enter job location" required>
+            </div>
+
+            <div class="form-group">
+                <label>Job Type</label>
+                <select name="job_type" required>
+                    <option value="">Select Job Type</option>
+                    <option>Full Time</option>
+                    <option>Part Time</option>
+                    <option>Internship</option>
+                    <option>Remote</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Salary</label>
+                <input type="text" name="salary" placeholder="Enter salary" required>
+            </div>
+
+            <div class="form-group">
+                <label>Last Date to Apply</label>
+                <input type="date" name="last_date" required>
+            </div>
+
+            <button type="submit">Post Job</button>
+
+        </form>
+
+    </div>
+</div>
+
+{% endblock %}

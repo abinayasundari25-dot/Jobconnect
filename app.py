@@ -80,6 +80,24 @@ def resume_upload():
 
     return render_template('resume_upload.html')
 
+@app.route('/employer-dashboard')
+def employer_dashboard():
+    return render_template('employer_dashboard.html')
+
+@app.route('/create-job')
+def create_job():
+    return render_template('create_job.html')
+
+@app.route('/manage-jobs')
+def manage_jobs():
+    return render_template('manage_jobs.html')
+
+@app.route('/applicants')   
+def applicants():
+    return render_template('applicants.html') 
+
+ 
+
 
 
 app.run(debug=True)

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h2>Manage Job Vacancies</h2>
+    <p>View and manage your posted job vacancies.</p>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h3>Python Developer</h3>
+            <p><strong>Company:</strong> ABC Technologies</p>
+            <p><strong>Location:</strong> Chennai</p>
+            <p><strong>Job Type:</strong> Full Time</p>
+            <p><strong>Status:</strong> Active</p>
+            <button type="button" onclick="alert('Edit job functionality will be available soon!')">
+                Edit Job
+            </button>
+            <button type="button" onclick="alert('Job deleted successfully!')">
+                Delete Job
+            </button>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Web Developer</h3>
+            <p><strong>Company:</strong> XYZ Solutions</p>
+            <p><strong>Location:</strong> Madurai</p>
+            <p><strong>Job Type:</strong> Full Time</p>
+            <p><strong>Status:</strong> Active</p>
+            <button type="button" onclick="alert('Edit job functionality will be available soon!')">
+                Edit Job
+            </button>
+            <button type="button" onclick="alert('Job deleted successfully!')">
+                Delete Job
+            </button>
+        </div>
+
+    </div>
+
+    <p>
+        <a href="/create-job">Create New Job Vacancy</a>
+    </p>
+
+</div>
+
+{% endblock %}

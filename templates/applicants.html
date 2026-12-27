@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h2>View Applicant Details</h2>
+    <p>View candidates who applied for your job vacancies.</p>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+
+            <h3>Applicant 1</h3>
+
+            <p><strong>Name:</strong> Arun Kumar</p>
+            <p><strong>Email:</strong> arun@gmail.com</p>
+            <p><strong>Phone:</strong> 9876543210</p>
+            <p><strong>Qualification:</strong> B.Sc Computer Science</p>
+            <p><strong>Skills:</strong> Python, SQL, Django</p>
+            <p><strong>Applied Job:</strong> Python Developer</p>
+
+            <button type="button" onclick="alert('Applicant resume details will be available soon!')">
+                View Resume
+            </button>
+
+            <button type="button" onclick="alert('Application accepted successfully!')">
+                Accept
+            </button>
+
+            <button type="button" onclick="alert('Application rejected successfully!')">
+                Reject
+            </button>
+
+        </div>
+
+        <div class="dashboard-card">
+
+            <h3>Applicant 2</h3>
+
+            <p><strong>Name:</strong> Priya Sharma</p>
+            <p><strong>Email:</strong> priya@gmail.com</p>
+            <p><strong>Phone:</strong> 9876543211</p>
+            <p><strong>Qualification:</strong> B.E Computer Science</p>
+            <p><strong>Skills:</strong> HTML, CSS, JavaScript</p>
+            <p><strong>Applied Job:</strong> Web Developer</p>
+
+            <button type="button" onclick="alert('Applicant resume details will be available soon!')">
+                View Resume
+            </button>
+
+            <button type="button" onclick="alert('Application accepted successfully!')">
+                Accept
+            </button>
+
+            <button type="button" onclick="alert('Application rejected successfully!')">
+                Reject
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
